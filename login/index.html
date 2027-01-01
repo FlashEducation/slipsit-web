@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-base="/slipsit-web/" data-api="https://edjbbfyixxonipdfimzp.supabase.co" data-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVkamJiZnlpeHhvbmlwZGZpbXpwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyOTIwMjMsImV4cCI6MjExMjg2ODAyM30.Me6pLhqz0YKkhZpyp7BC8axkP-LEcR5eIJ3XSTSD9-M">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://edjbbfyixxonipdfimzp.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Log In to SlipSit</title>
+<meta name="description" content="Log in to your SlipSit account with your email or Apple ID.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SlipSit">
+<meta property="og:title" content="Log In to SlipSit"><meta property="og:description" content="Log in to your SlipSit account with your email or Apple ID.">
+<meta property="og:url" content="https://flasheducation.github.io/slipsit-web/login/"><meta property="og:image" content="https://flasheducation.github.io/slipsit-web/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2453E6">
+<link rel="icon" href="/slipsit-web/icon.png" type="image/png"><link rel="apple-touch-icon" href="/slipsit-web/icon.png">
+<link rel="stylesheet" href="/slipsit-web/style.css?v=19ff4f00">
+<script type="module" src="/slipsit-web/app.js?v=51bc8512"></script>
+<script type="module" src="/slipsit-web/account.js?v=fbacb468"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="bar"><a class="mark" href="/slipsit-web/" aria-label="SlipSit home" style="--tick:#2453E6"><svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-12 50 50)"><path fill="currentColor" d="M11 15H89A11 11 0 0 1 100 26V38A12 12 0 0 0 100 62V74A11 11 0 0 1 89 85H11A11 11 0 0 1 0 74V62A12 12 0 0 0 0 38V26A11 11 0 0 1 11 15Z"/><path d="M27 50 43.500 65 73 35" fill="none" stroke="var(--tick,#2453E6)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></svg>slipsit.</a><nav aria-label="Main"><a href="/slipsit-web/bet-ideas/">Bet ideas</a><a href="/slipsit-web/tools/">Tools</a><a href="/slipsit-web/guides/">Guides</a></nav><nav class="acct" aria-label="Account"><a href="/slipsit-web/login/" id="nav-login">Log in</a><a class="pill" href="/slipsit-web/signup/" id="nav-signup">Sign up</a></nav></div></div></header>
+<main id="main"><div class="authbox"><h1>Log in</h1><div class="slip on-bg" id="auth" data-mode="login"><noscript><p>Accounts need JavaScript. Turn it on and reload this page.</p></noscript><p class="loading" role="status">One moment...</p>
+<button class="btn full apple" id="apple" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Continue with Apple</button><div class="or" hidden>or</div>
+<form id="email-form" novalidate hidden><div class="f"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" placeholder="maya@example.com"></div><button class="btn full" type="submit">Email me a code</button></form>
+<form id="code-form" novalidate hidden><p>We sent a code to <strong id="sent-to"></strong>.</p><div class="f"><label for="otp">Code</label><input id="otp" name="code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></div><button class="btn full" type="submit">Continue</button><p class="fine"><button class="link" type="button" id="resend">Send it again</button> or <button class="link" type="button" id="change">change the email</button>. <span id="resent" role="status"></span></p></form>
+<p class="err" role="alert"></p></div><p class="fine">New here? <a href="/slipsit-web/signup/">Sign up</a>. Just making a slip? <a href="/slipsit-web/">You don’t need an account</a>.</p></div></main>
+<footer><div class="wrap"><a class="mark" href="/slipsit-web/" aria-label="SlipSit home" style="--tick:#fff"><svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-12 50 50)"><path fill="currentColor" d="M11 15H89A11 11 0 0 1 100 26V38A12 12 0 0 0 100 62V74A11 11 0 0 1 89 85H11A11 11 0 0 1 0 74V62A12 12 0 0 0 0 38V26A11 11 0 0 1 11 15Z"/><path d="M27 50 43.500 65 73 35" fill="none" stroke="var(--tick,#2453E6)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></svg>slipsit.</a>
+<nav aria-label="Footer"><a href="/slipsit-web/bet-ideas/funny-bets/">Funny bets</a><a href="/slipsit-web/bet-ideas/bets-for-couples/">Bets for couples</a><a href="/slipsit-web/bet-ideas/sports-bets-with-friends/">Sports bets</a><a href="/slipsit-web/bet-ideas/office-bets/">Office bets</a><a href="/slipsit-web/bet-ideas/loser-punishments/">Loser punishments</a><a href="/slipsit-web/bet-ideas/fantasy-football-punishments/">Fantasy football punishments</a><a href="/slipsit-web/bet-ideas/new-year-bets/">New Year bets</a><a href="/slipsit-web/guides/how-to-make-a-bet-with-a-friend/">How to make a bet with a friend</a><a href="/slipsit-web/guides/how-to-settle-a-bet/">How to settle a bet</a><a href="/slipsit-web/bet-contract-template/">Bet contract template</a><a href="/slipsit-web/tools/football-squares/">Football squares</a><a href="/slipsit-web/tools/bet-generator/">Random bet generator</a><a href="/slipsit-web/tools/what-are-the-odds/">What are the odds</a><a href="/slipsit-web/#app">The iPhone app</a><a href="/slipsit-web/privacy/">Privacy</a></nav>
+<p>Slips made on this website are a record between friends. SlipSit doesn’t collect, hold or pay out anything through this site. The SlipSit app is for adults 21 and over. If betting has stopped being fun, call 1-800-GAMBLER in the US.</p></div></footer>
+</body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flasheducation.github.io/slipsit-web/sitemap.xml
